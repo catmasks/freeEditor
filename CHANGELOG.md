@@ -2,9 +2,20 @@
 
 > All notable version updates are recorded in this file.
 
+## [1.0.1] - 2026-09-03
+
+### Added
+
+- Added SSR support.
+- Added multiple instance methods.
+
+### Fixes
+
+- Fixed multiple known issues.
+
 ## [1.0.0] - 2026-08-18
 
-### New Features
+### Added
 
 - Added the `Format Painter`, `Undo`, `Redo`, `Clear Formatting`, `Table` plugins.
 - Added the `Import Word`, `Export Word` plugins.

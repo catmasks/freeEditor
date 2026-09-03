@@ -7,6 +7,20 @@
 <h4 align="center">A lightweight rich text editor built on the TipTap core</h4>
 <h4 align="center">Out‑of‑the‑box, supports all front‑end frameworks, with built‑in Chinese, English, and Japanese languages, and is compatible with SSR</h4>
 <p align="center">
+  <a href="https://github.com/catmasks/freeEditor" target="_blank" title="Visit GitHub repository">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-FreeEditor-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://gitee.com/catmasks/freeEditor" target="_blank" title="Visit Gitee repository">
+    <img alt="Gitee" src="https://img.shields.io/badge/Gitee-freeEditor-C71D23?style=for-the-badge&logo=gitee&logoColor=white">
+  </a>
+  <a href="https://www.npmjs.com/package/@catmasks/free-editor" target="_blank" title="Visit npm repository">
+    <img alt="npm" src="https://img.shields.io/badge/npm-@catmasks/free--editor-CB3837?style=for-the-badge&logo=npm&logoColor=white">
+  </a>
+</p>
+
+> If this project has been helpful to you, please consider giving it a ⭐. This way, you will receive timely notifications when new versions are released.
+
+<p align="center">
   <img src="./csrTest/src/assets/freeEditor.png" alt="freeEditor">
 </p>
 
@@ -38,10 +52,6 @@ const editor = new Editor(document.getElementById("editor"), {
   placeholder: "Please enter content...",
 });
 ```
-
-### 💡 Tip
-
-> If this project has been helpful to you, please consider giving it a ⭐. This way, you will receive timely notifications when new versions are released.
 
 ---
 

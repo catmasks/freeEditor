@@ -7,6 +7,20 @@
 <h4 align="center">TipTap コアをベースに構築された軽量リッチテキストエディタ</h4>
 <h4 align="center">すぐに使え、すべてのフロントエンドフレームワークをサポートし、中国語・英語・日本語を内蔵し、SSR と互換性がある</h4>
 <p align="center">
+  <a href="https://github.com/catmasks/freeEditor" target="_blank" title="GitHub倉庫へ">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-FreeEditor-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://gitee.com/catmasks/freeEditor" target="_blank" title="Gitee倉庫へ">
+    <img alt="Gitee" src="https://img.shields.io/badge/Gitee-freeEditor-C71D23?style=for-the-badge&logo=gitee&logoColor=white">
+  </a>
+  <a href="https://www.npmjs.com/package/@catmasks/free-editor" target="_blank" title="npmパケットアドレスへ">
+    <img alt="npm" src="https://img.shields.io/badge/npm-@catmasks/free--editor-CB3837?style=for-the-badge&logo=npm&logoColor=white">
+  </a>
+</p>
+
+> このプロジェクトがお役に立てば、⭐ を付けてくださると幸いです。新しいバージョンがリリースされた際に、通知を受け取ることができます。
+
+<p align="center">
   <img src="./csrTest/src/assets/freeEditor.png" alt="freeEditor">
 </p>
 
@@ -38,10 +52,6 @@ const editor = new Editor(document.getElementById("editor"), {
   placeholder: "内容を入力してください...",
 });
 ```
-
-### 💡 ヒント
-
-> このプロジェクトがお役に立てば、⭐ を付けてくださると幸いです。新しいバージョンがリリースされた際に、通知を受け取ることができます。
 
 ---
 

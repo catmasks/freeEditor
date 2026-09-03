@@ -7,6 +7,20 @@
 <h4 align="center">一个基于 TipTap 内核开发的轻量级富文本编辑器</h4>
 <h4 align="center">开箱即用，支持所有前端框架，内置中英日三种语言，兼容SSR</h4>
 <p align="center">
+  <a href="https://github.com/catmasks/freeEditor" target="_blank" title="前往 GitHub 仓库">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-FreeEditor-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://gitee.com/catmasks/freeEditor" target="_blank" title="前往 Gitee 仓库">
+    <img alt="Gitee" src="https://img.shields.io/badge/Gitee-freeEditor-C71D23?style=for-the-badge&logo=gitee&logoColor=white">
+  </a>
+  <a href="https://www.npmjs.com/package/@catmasks/free-editor" target="_blank" title="前往 npm 包地址">
+    <img alt="npm" src="https://img.shields.io/badge/npm-@catmasks/free--editor-CB3837?style=for-the-badge&logo=npm&logoColor=white">
+  </a>
+</p>
+
+> 如果有帮助到您，请点一个 ⭐，这样，在发布新的版本时，您可以及时获得通知。
+
+<p align="center">
   <img src="./csrTest/src/assets/freeEditor.png" alt="freeEditor">
 </p>
 
@@ -38,10 +52,6 @@ const editor = new Editor(document.getElementById("editor"), {
   placeholder: "请输入内容...",
 });
 ```
-
-### 💡 提示
-
-> 如果有帮助到您，请点一个 ⭐，这样，在发布新的版本时，您可以及时获得通知。
 
 ---
 
